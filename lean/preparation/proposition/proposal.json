@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "primes of the form",
+      "id": "prime",
+      "lean_fragment": "Nat.Prime q",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2^k + 3^k",
+      "id": "exponent",
+      "lean_fragment": "∃ k : ℕ, 1 ≤ k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2^k + 3^k + 6",
+      "id": "value",
+      "lean_fragment": "q = 2 ^ k + 3 ^ k + 6",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "infinitely many primes",
+      "id": "infinite",
+      "lean_fragment": "Set.Infinite nathPrimeValues",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-c5c2fe5febde643e4be8b8def53bb18050436a7e",
+  "reading": {
+    "en": {
+      "contribution": "The two powers must grow together. Even small changes to the constant change the successful exponents. With exponent two, adding six gives the prime nineteen, while adding two gives fifteen.",
+      "credit": "Hemjyoti Nath proposed the conjecture in April 2022. The Open Math Agents formulation by niclorusso also allows exponent zero, which contributes the composite number eight.",
+      "motivation": "The first five values are prime. The sixth is 799, which factors as seventeen times forty-seven. The next prime value occurs at exponent eight. How far can this pattern of returning to primes continue?",
+      "statement": "Are there infinitely many distinct primes $q$ for which there is a positive integer $k$ satisfying\n\n$$q=2^k+3^k+6\\,?$$",
+      "title": "Can adding six to the sum of the same powers of two and three give infinitely many primes?"
+    },
+    "zh": {
+      "contribution": "两个幂的指数必须相同。常数项的微小变化就能改变哪些指数符合条件。例如指数同为二时，加六得到素数十九，加二得到十五。",
+      "credit": "Hemjyoti Nath 于 2022 年 4 月提出此猜想。niclorusso 在 Open Math Agents 中的表述也允许指数为零，此时得到合数八。",
+      "motivation": "前五项都是素数。第六项为 799，等于 17 乘 47。到指数为八时又得到素数。这样的回归能一直发生吗？",
+      "statement": "是否存在无穷多个不同的素数 $q$，使得对某个正整数 $k$ 有\n\n$$q=2^k+3^k+6\\,?$$",
+      "title": "二和三的同次幂之和加六能否得到无穷多个不同的素数"
+    }
+  },
+  "repository": "lean4human/L4H-20261226-151307-4FF9-NathPrimeValuesAtCommonExponents",
+  "review_scope": {
+    "boundary_cases": "The source program starts at one. Allowing zero would add the candidate eight, which fails the prime test. The program’s upper limit of one thousand applies only to that computation. The conjecture has no upper bound.",
+    "correspondence": {
+      "conclusion": "The set of prime values is infinite.",
+      "correspondence": "The set tests each candidate q for primality and uses a single witness k in both powers. The lower bound enforces the program’s starting index. Taking the infinite set of values counts distinct primes directly.",
+      "definitions": "The set consists of natural numbers q. Each prime q must have a positive integer witness k, common to the powers of two and three.",
+      "hypotheses": "For each positive integer $k$ let $a_k=2^k+3^k+6$. The two powers have the same exponent.",
+      "reviewer": "site-review-u7Ow6Up0PuyCdHEahQiNC1z71UiOeL-l7ZVdz1bLd88",
+      "scope": "The source program starts at one. Allowing zero would add the candidate eight, which fails the prime test. The program’s upper limit of one thousand applies only to that computation. The conjecture has no upper bound.",
+      "source_statement": "Are there infinitely many distinct primes $q$ for which there is a positive integer $k$ satisfying\n\n$$q=2^k+3^k+6\\,?$$"
+    },
+    "dependencies": "Natural number addition and exponentiation, primality, sets and infinitude.",
+    "domains": "The set consists of natural numbers q. Each prime q must have a positive integer witness k, common to the powers of two and three.",
+    "nonvacuity": "Positive exponents one and two give eleven and nineteen. Exponent six gives the composite number 799.",
+    "preparer": "site-publication-c5c2fe5febde643e4be8b8def53bb18050436a7e",
+    "reviewer": "site-review-u7Ow6Up0PuyCdHEahQiNC1z71UiOeL-l7ZVdz1bLd88",
+    "source_sha256": "0b16c5366f0ecbf776be054412beb4d4b85058c5e2728998262ccb3ece6a5e5c",
+    "target_digest": "5c98d56a9e62131e5344ea51991472fb34ac2a54be890ce775b37b3b72464885"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hemjyoti Nath"
+    ],
+    "locator": "Hemjyoti Nath, OEIS A353102, revision fourteen, lines five and six, Nath’s conjecture on infinitely many prime values.",
+    "path": "README.md",
+    "prior_credit": "Hemjyoti Nath proposed the conjecture in April 2022. The Open Math Agents formulation by niclorusso also allows exponent zero, which contributes the composite number eight.",
+    "revision": "c5c2fe5febde643e4be8b8def53bb18050436a7e",
+    "sha256": "0b16c5366f0ecbf776be054412beb4d4b85058c5e2728998262ccb3ece6a5e5c"
+  },
+  "source_digest": "0b16c5366f0ecbf776be054412beb4d4b85058c5e2728998262ccb3ece6a5e5c",
+  "sources": {
+    "README.md": {
+      "sha256": "0b16c5366f0ecbf776be054412beb4d4b85058c5e2728998262ccb3ece6a5e5c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\nimport Mathlib.Data.Set.Finite.Basic\n\ndef nathPrimeValues : Set ℕ :=\n  {q : ℕ | Nat.Prime q ∧ ∃ k : ℕ, 1 ≤ k ∧ q = 2 ^ k + 3 ^ k + 6}\n\ndef wishpool_target_prop : Prop :=\n  Set.Infinite nathPrimeValues\n",
+    "state": "preparing",
+    "target_digest": "5c98d56a9e62131e5344ea51991472fb34ac2a54be890ce775b37b3b72464885"
+  },
+  "target_id": "proposition"
+}
