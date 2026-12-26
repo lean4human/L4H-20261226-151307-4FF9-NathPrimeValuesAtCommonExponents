@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261226-151307-4FF9-NathPrimeValuesAtCommonExponents",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5c98d56a9e62131e5344ea51991472fb34ac2a54be890ce775b37b3b72464885",
+      "source": {
+        "revision": "c5c2fe5febde643e4be8b8def53bb18050436a7e",
+        "path": "README.md",
+        "sha256": "0b16c5366f0ecbf776be054412beb4d4b85058c5e2728998262ccb3ece6a5e5c",
+        "authors": [
+          "Hemjyoti Nath"
+        ],
+        "locator": "Hemjyoti Nath, OEIS A353102, revision fourteen, lines five and six, Nath’s conjecture on infinitely many prime values.",
+        "prior_credit": "Hemjyoti Nath proposed the conjecture in April 2022. The Open Math Agents formulation by niclorusso also allows exponent zero, which contributes the composite number eight."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many distinct primes $q$ for which there is a positive integer $k$ satisfying\n\n$$q=2^k+3^k+6\\,?$$",
+          "title": "Can adding six to the sum of the same powers of two and three give infinitely many primes?",
+          "value": "The two powers must grow together. Even small changes to the constant change the successful exponents. With exponent two, adding six gives the prime nineteen, while adding two gives fifteen."
+        },
+        "zh": {
+          "statement": "是否存在无穷多个不同的素数 $q$，使得对某个正整数 $k$ 有\n\n$$q=2^k+3^k+6\\,?$$",
+          "title": "二和三的同次幂之和加六能否得到无穷多个不同的素数",
+          "value": "两个幂的指数必须相同。常数项的微小变化就能改变哪些指数符合条件。例如指数同为二时，加六得到素数十九，加二得到十五。"
+        }
+      }
+    }
+  }
 }
