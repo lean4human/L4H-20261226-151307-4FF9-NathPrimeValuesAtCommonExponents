@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero and one are not possible prime outputs. Exponent zero would also contribute no prime.",
+      "clause": "prime",
+      "conclusion": "Only prime outputs contribute to the set whose infinitude is asked.",
+      "definitions": "The natural primality predicate applies to the output value, not to the exponent or individual summands.",
+      "dependencies": "Depends on the ordinary Mathlib natural primality predicate.",
+      "hypotheses": "Primality is a conjunct encountered before choosing the exponent witness in the set definition.",
+      "nonvacuity": "Eleven and nineteen are valid values, as checked in the frozen model and finite replay.",
+      "quantifiers": "The set ranges over natural values; each eligible value must itself be prime.",
+      "scope_and_credit": "The pinned edition describes prime outputs explicitly on lines five and six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The earlier zero-inclusive formulation adds only eight as a candidate, so the two eligible sets are equal.",
+      "clause": "exponent",
+      "conclusion": "There is no upper bound on the witness in the conjecture. The one-thousand bound is local to the program.",
+      "definitions": "The same exponent powers two and three, and the explicit lower bound is one.",
+      "dependencies": "Lean verifies equivalence to the zero-inclusive set by ruling out the composite zero case.",
+      "hypotheses": "The lower bound matches the positive indices in the source examples and finite program.",
+      "nonvacuity": "Exponent one satisfies the bound and yields eleven; it is an actual witness.",
+      "quantifiers": "A single natural exponent is chosen separately for each value in the set.",
+      "scope_and_credit": "The Open Math Agents formulation credited to niclorusso is the prior equivalent question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At exponent six the correct candidate is composite seven hundred ninety-nine, with factors seventeen and forty-seven.",
+      "clause": "value",
+      "conclusion": "Changing the addition to two would give the related but different candidate rule.",
+      "definitions": "Both powers are natural exponentiation with fixed bases, and six is added after summing them.",
+      "dependencies": "The exact Lean arithmetic matches the fixed definition. Strict monotonicity comes from both bases exceeding one.",
+      "hypotheses": "A value must equal the entire prescribed expression, in addition to passing the primality condition.",
+      "nonvacuity": "The first two candidates are eleven and nineteen; every printed term was replayed.",
+      "quantifiers": "The equality follows the existential binder for the common exponent.",
+      "scope_and_credit": "The frozen equality follows the exact formula on lines five and six of Nath's revision fourteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The bounded exact replay supplies examples and leaves infinitude unsettled.",
+      "clause": "infinite",
+      "conclusion": "Strict injectivity proves equivalence between infinite prime outputs and infinite successful exponents.",
+      "definitions": "The target is exactly the infinitude of the frozen value set, with no finite cutoff.",
+      "dependencies": "Lean checks the image characterization and infinitude equivalence using the standard set library.",
+      "hypotheses": "There are no asymptotic or probabilistic hypotheses in the original conjecture or Lean target.",
+      "nonvacuity": "The accepted exponents through one thousand include one through five and eighteen further successes.",
+      "quantifiers": "The infinitude predicate quantifies over the entire set of distinct eligible natural values.",
+      "scope_and_credit": "The linked merged Open Math Agents proposition has a proof placeholder. The fixed OEIS passage states a conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "dc3f47ff1984b3b878da9283ca2f7976f4dd60b3cbc434c916d20061b66eaa1b",
+  "repository": "lean4human/L4H-20261226-151307-4FF9-NathPrimeValuesAtCommonExponents",
+  "reviewer_operation": "site-review-u7Ow6Up0PuyCdHEahQiNC1z71UiOeL-l7ZVdz1bLd88",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Nath’s fixed conjecture is fully represented by the four clauses. They identify the natural prime output, the common positive index, the equality with the sum of the two powers and the shift, and set infinitude. Lean checked the independent characterization as the image of the eligible index set and equality with the prior zero-inclusive Open Math Agents formulation.",
+  "source_digest": "0b16c5366f0ecbf776be054412beb4d4b85058c5e2728998262ccb3ece6a5e5c",
+  "target_id": "proposition"
+}
