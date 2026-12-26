@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "5c98d56a9e62131e5344ea51991472fb34ac2a54be890ce775b37b3b72464885",
-      "source": {
-        "revision": "c5c2fe5febde643e4be8b8def53bb18050436a7e",
-        "path": "README.md",
-        "sha256": "0b16c5366f0ecbf776be054412beb4d4b85058c5e2728998262ccb3ece6a5e5c",
-        "authors": [
-          "Hemjyoti Nath"
-        ],
-        "locator": "Hemjyoti Nath, OEIS A353102, revision fourteen, lines five and six, Nath’s conjecture on infinitely many prime values.",
-        "prior_credit": "Hemjyoti Nath proposed the conjecture in April 2022. The Open Math Agents formulation by niclorusso also allows exponent zero, which contributes the composite number eight."
-      },
       "reading": {
         "en": {
           "statement": "Are there infinitely many distinct primes $q$ for which there is a positive integer $k$ satisfying\n\n$$q=2^k+3^k+6\\,?$$",
@@ -35,7 +23,43 @@
           "title": "二和三的同次幂之和加六能否得到无穷多个不同的素数",
           "value": "两个幂的指数必须相同。常数项的微小变化就能改变哪些指数符合条件。例如指数同为二时，加六得到素数十九，加二得到十五。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The source program starts at one. Allowing zero would add the candidate eight, which fails the prime test. The program’s upper limit of one thousand applies only to that computation. The conjecture has no upper bound.",
+        "correspondence": {
+          "conclusion": "The set of prime values is infinite.",
+          "correspondence": "The set tests each candidate q for primality and uses a single witness k in both powers. The lower bound enforces the program’s starting index. Taking the infinite set of values counts distinct primes directly.",
+          "definitions": "The set consists of natural numbers q. Each prime q must have a positive integer witness k, common to the powers of two and three.",
+          "hypotheses": "For each positive integer $k$ let $a_k=2^k+3^k+6$. The two powers have the same exponent.",
+          "reviewer": "site-review-u7Ow6Up0PuyCdHEahQiNC1z71UiOeL-l7ZVdz1bLd88",
+          "scope": "The source program starts at one. Allowing zero would add the candidate eight, which fails the prime test. The program’s upper limit of one thousand applies only to that computation. The conjecture has no upper bound.",
+          "source_statement": "Are there infinitely many distinct primes $q$ for which there is a positive integer $k$ satisfying\n\n$$q=2^k+3^k+6\\,?$$"
+        },
+        "dependencies": "Natural number addition and exponentiation, primality, sets and infinitude.",
+        "domains": "The set consists of natural numbers q. Each prime q must have a positive integer witness k, common to the powers of two and three.",
+        "evidence": {
+          "audit_sha256": "4b70972b39e5995c4d86c31e9bb99aca05678dd6ada03a0ea2e3b84e438eb322",
+          "owner_pull_request": 1,
+          "proposal_sha256": "dc3f47ff1984b3b878da9283ca2f7976f4dd60b3cbc434c916d20061b66eaa1b"
+        },
+        "nonvacuity": "Positive exponents one and two give eleven and nineteen. Exponent six gives the composite number 799.",
+        "preparer": "site-publication-c5c2fe5febde643e4be8b8def53bb18050436a7e",
+        "reviewer": "site-review-u7Ow6Up0PuyCdHEahQiNC1z71UiOeL-l7ZVdz1bLd88",
+        "source_sha256": "0b16c5366f0ecbf776be054412beb4d4b85058c5e2728998262ccb3ece6a5e5c",
+        "target_digest": "5c98d56a9e62131e5344ea51991472fb34ac2a54be890ce775b37b3b72464885"
+      },
+      "source": {
+        "authors": [
+          "Hemjyoti Nath"
+        ],
+        "locator": "Hemjyoti Nath, OEIS A353102, revision fourteen, lines five and six, Nath’s conjecture on infinitely many prime values.",
+        "path": "README.md",
+        "prior_credit": "Hemjyoti Nath proposed the conjecture in April 2022. The Open Math Agents formulation by niclorusso also allows exponent zero, which contributes the composite number eight.",
+        "revision": "c5c2fe5febde643e4be8b8def53bb18050436a7e",
+        "sha256": "0b16c5366f0ecbf776be054412beb4d4b85058c5e2728998262ccb3ece6a5e5c"
+      },
+      "state": "ready",
+      "target_digest": "5c98d56a9e62131e5344ea51991472fb34ac2a54be890ce775b37b3b72464885"
     }
   }
 }
